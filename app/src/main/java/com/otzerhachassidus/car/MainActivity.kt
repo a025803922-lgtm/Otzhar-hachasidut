@@ -47,7 +47,7 @@ class MainActivity : Activity() {
         searchBox = EditText(this).apply {
             hint = "חיפוש שיעור, ספר או נושא באתר…"
             textSize = 21f
-            singleLine = true
+            setSingleLine(true)
             setTextColor(Color.WHITE)
             setHintTextColor(Color.LTGRAY)
             setPadding(12, 0, 12, 0)
