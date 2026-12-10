@@ -10,3 +10,6 @@ Large-text Hebrew RTL listening interface for Topway TS10 (1280×720 landscape).
 
 GitHub Actions builds a debug APK on pushes to main and manual runs.
 Package: `com.otzerhachassidus.car`
+
+
+Build workflow: `.github/workflows/android.yml`.
